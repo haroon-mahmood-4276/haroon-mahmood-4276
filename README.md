@@ -35,7 +35,6 @@ Welcome to my GitHub profile! I’m passionate about building creative solutions
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=haroon-mahmood-4276&show_icons=true&theme=vue"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haroon-mahmood-4276&theme=vue"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=haroon-mahmood-4276&theme=vue"/>
 </p>
 
