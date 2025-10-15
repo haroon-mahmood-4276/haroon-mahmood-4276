@@ -17,17 +17,17 @@ Welcome to my GitHub profile! I’m passionate about building creative solutions
 
 ## 🧰 Tech Stack
 
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white)
 
-![Nuxt](https://img.shields.io/badge/-Nuxt-00DC82?logo=nuxt)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?logo=vue.js)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js)
+![Nuxt](https://img.shields.io/badge/-Nuxt-00DC82?logo=nuxt&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?logo=vue.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql)
-![Postgres](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
+![Postgres](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 
 ---
 
